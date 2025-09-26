@@ -1,0 +1,6 @@
+@ETicaretApı_HostAddress = http://localhost:5007
+
+GET {{ETicaretApı_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
